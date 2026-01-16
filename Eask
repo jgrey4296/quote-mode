@@ -9,10 +9,8 @@
 (website-url "https://github.com/jgrey4296/timeline-mode")
 (keywords )
 
-(package-file "timeline-mode.el")
-(files "*.el")
-
-(script "test" "echo \"Error: no test specified\" && exit 1")
+(package-descriptor "timeline-mode-pkg.el")
+(files "./quote-*.el")
 
 (source "gnu")
 (source "melpa")
